@@ -25,7 +25,7 @@
 |---|---|
 | Track | Creative Apps |
 | Main demo route | https://studymate-pro.up.railway.app/ |
-| Youtube Demo Video | https://youtu.be/cF1OCUgJjLg|
+| Youtube Demo Video | https://youtu.be/juA3TgNflFY?feature=shared|
 | Microsoft IQ layer | Microsoft Foundry IQ |
 | Copilot proof | GitHub Copilot workflow plus a local MCP server |
 | Core hook | Learn course material through Plain Mode, Story Mode, Exam Prep, XP, and a revision PDF |
@@ -251,7 +251,7 @@ Expected format:
 ## Quick Start
 
 ```bash
-git clone https://github.com/adetorojeremiahfadesayo/Hackmic.git
+git clone https://github.com/JATIN-PANDAY/Study-Mate.git
 cd Hackmic/studymate
 npm install
 cp .env.example .env.local
