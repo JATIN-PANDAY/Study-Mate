@@ -296,15 +296,6 @@ git ls-files -- ".env*" "**/.env*"
 
 That command should return nothing.
 
-## Submission Checklist
-
-- [x] Creative Apps track: guided study experience with Story Mode, XP, and PDF reward
-- [x] Microsoft IQ requirement: Foundry IQ adapter documented and included
-- [x] GitHub Copilot requirement: usage documented, MCP server included
-- [x] Demo route: `/demo` works without an account
-- [x] Setup instructions: full local setup documented above
-- [x] Security: `.env.local` is git-ignored
-
 ---
 
 <div align="center">
